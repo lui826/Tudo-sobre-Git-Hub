@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aprenda GitHub do zero com um tutorial completo e gratuito.">
+  <title>GitHub Academy | Aprenda GitHub</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a href="#inicio" class="logo"><span>⌘</span> GitHub Academy</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">☰</button>
+    <nav id="nav-menu" class="nav-menu">
+      <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#tutorial">Tutorial</a>
+      <a href="#comandos">Comandos</a><a href="#dicas">Dicas</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="tag">GUIA COMPLETO PARA INICIANTES</span>
+        <h1>Domine o <span>GitHub</span> do zero ao avançado.</h1>
+        <p>Aprenda a criar repositórios, organizar projetos, trabalhar em equipe e publicar seus próprios sites. Tudo explicado passo a passo!</p>
+        <div class="hero-buttons">
+          <a href="#tutorial" class="btn primary">Começar a aprender</a>
+          <a href="#sobre" class="btn secondary">Conhecer o GitHub</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="card-top"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span><span>meu-projeto</span></div>
+        <pre><code>// Meu primeiro projeto
+
+const aprendizado = {
+  tecnologia: "GitHub",
+  nivel: "Iniciante",
+  objetivo: "Aprender"
+};
+
+console.log("Vamos começar!");</code></pre>
+        <div class="card-footer"><span>✓ Projeto organizado</span><span>HTML + CSS + JS</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="section-heading">
+        <span class="tag">01 — INTRODUÇÃO</span><h2>O que é o GitHub?</h2>
+        <p>Entenda a ferramenta que conecta desenvolvedores do mundo inteiro.</p>
+      </div>
+      <div class="content-grid">
+        <article class="info-card"><div class="card-icon">🌎</div><h3>GitHub</h3><p>O GitHub é uma plataforma online que permite armazenar códigos, compartilhar projetos, acompanhar alterações e colaborar com outros desenvolvedores.</p></article>
+        <article class="info-card"><div class="card-icon">📦</div><h3>O que é Git?</h3><p>Git é um sistema de controle de versão. Ele registra as alterações feitas nos arquivos e permite acompanhar a evolução de um projeto.</p></article>
+        <article class="info-card"><div class="card-icon">💻</div><h3>Para que serve?</h3><p>Serve para organizar códigos, criar portfólios, desenvolver projetos, trabalhar em equipe e compartilhar soluções.</p></article>
+      </div>
+    </section>
+
+    <section class="section alt" id="tutorial">
+      <div class="section-heading"><span class="tag">02 — PASSO A PASSO</span><h2>Aprenda a utilizar o GitHub</h2><p>Siga as etapas e crie seu primeiro repositório.</p></div>
+      <div class="steps">
+        <article class="step"><span class="step-number">01</span><div><h3>Crie sua conta</h3><p>Entre no site oficial do GitHub, clique em Sign up, preencha seus dados e finalize o cadastro.</p><a href="https://github.com/signup" target="_blank" rel="noopener noreferrer">Criar conta no GitHub ↗</a></div></article>
+        <article class="step"><span class="step-number">02</span><div><h3>Conheça seu perfil</h3><p>Depois de entrar, você terá acesso ao seu perfil. Nele ficam seus projetos, informações e contribuições.</p></div></article>
+        <article class="step"><span class="step-number">03</span><div><h3>Crie um repositório</h3><p>Clique em New repository. Escolha um nome, escreva uma descrição e defina se o projeto será público ou privado.</p></div></article>
+        <article class="step"><span class="step-number">04</span><div><h3>Adicione seus arquivos</h3><p>Utilize Add file e depois Upload files para enviar seus arquivos HTML, CSS, JavaScript e outros documentos.</p></div></article>
+        <article class="step"><span class="step-number">05</span><div><h3>Faça seu primeiro commit</h3><p>Commit é o registro de uma alteração. Escreva uma mensagem explicando o que foi adicionado e confirme.</p></div></article>
+        <article class="step"><span class="step-number">06</span><div><h3>Compartilhe seu projeto</h3><p>Copie o endereço do seu repositório e compartilhe com outras pessoas. Seu código estará disponível online se o repositório for público.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="comandos">
+      <div class="section-heading"><span class="tag">03 — TERMINAL</span><h2>Principais comandos do Git</h2><p>Estes comandos ajudam a controlar seus projetos diretamente pelo terminal.</p></div>
+      <div class="commands">
+        <article class="command-card"><code>git init</code><p>Inicializa um repositório Git na pasta atual.</p></article>
+        <article class="command-card"><code>git clone URL</code><p>Baixa uma cópia de um repositório remoto.</p></article>
+        <article class="command-card"><code>git status</code><p>Mostra o estado atual dos arquivos.</p></article>
+        <article class="command-card"><code>git add .</code><p>Prepara as alterações para o próximo commit.</p></article>
+        <article class="command-card"><code>git commit -m "mensagem"</code><p>Registra as alterações preparadas.</p></article>
+        <article class="command-card"><code>git push</code><p>Envia os commits para o repositório remoto.</p></article>
+        <article class="command-card"><code>git pull</code><p>Busca e integra alterações do repositório remoto.</p></article>
+        <article class="command-card"><code>git branch</code><p>Lista as ramificações do projeto.</p></article>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="section-heading"><span class="tag">04 — CONCEITOS IMPORTANTES</span><h2>Conheça os principais recursos</h2></div>
+      <div class="content-grid">
+        <article class="info-card"><div class="card-icon">🌿</div><h3>Branches</h3><p>Ramificações que permitem desenvolver funcionalidades separadamente, sem modificar diretamente a versão principal.</p></article>
+        <article class="info-card"><div class="card-icon">🔀</div><h3>Pull Requests</h3><p>Permitem propor alterações em um projeto, discutir o código e solicitar sua integração à branch principal.</p></article>
+        <article class="info-card"><div class="card-icon">🐛</div><h3>Issues</h3><p>São utilizadas para registrar problemas, sugestões, tarefas e melhorias relacionadas a um projeto.</p></article>
+        <article class="info-card"><div class="card-icon">📖</div><h3>README</h3><p>É um arquivo que apresenta o projeto, explicando sua finalidade, instalação e funcionamento.</p></article>
+        <article class="info-card"><div class="card-icon">🚀</div><h3>GitHub Pages</h3><p>É um serviço que permite publicar sites estáticos diretamente a partir de um repositório.</p></article>
+        <article class="info-card"><div class="card-icon">👥</div><h3>Colaboração</h3><p>Desenvolvedores podem trabalhar juntos, revisar códigos e contribuir para projetos compartilhados.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="dicas">
+      <div class="section-heading"><span class="tag">05 — DICAS</span><h2>Boas práticas para desenvolvedores</h2></div>
+      <div class="tips">
+        <p>✓ Utilize nomes claros para seus repositórios.</p><p>✓ Escreva mensagens de commit que expliquem suas alterações.</p>
+        <p>✓ Organize seus arquivos em pastas.</p><p>✓ Crie um README para explicar seus projetos.</p>
+        <p>✓ Não publique senhas, tokens ou chaves secretas.</p><p>✓ Mantenha seus projetos atualizados.</p>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="section-heading"><span class="tag">06 — PERGUNTAS FREQUENTES</span><h2>Você ainda tem dúvidas?</h2></div>
+      <div class="faq">
+        <details><summary>O GitHub é gratuito?</summary><p>Sim! O GitHub possui um plano gratuito com repositórios públicos e privados, além de diversos recursos.</p></details>
+        <details><summary>Preciso saber programar para usar GitHub?</summary><p>Não. Você pode utilizar o GitHub para armazenar arquivos e organizar projetos mesmo sem experiência em programação.</p></details>
+        <details><summary>Qual é a diferença entre Git e GitHub?</summary><p>Git é um sistema de controle de versão. GitHub é uma plataforma online que utiliza Git para hospedar e compartilhar projetos.</p></details>
+        <details><summary>Posso criar um portfólio no GitHub?</summary><p>Sim! Você pode organizar seus projetos e utilizar o GitHub Pages para publicar um site de portfólio.</p></details>
+        <details><summary>O que é um repositório?</summary><p>É um espaço onde ficam armazenados os arquivos de um projeto e seu histórico de alterações.</p></details>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <span class="tag">SEU PRÓXIMO PASSO</span><h2>Agora é sua vez de criar!</h2>
+      <p>A melhor maneira de aprender GitHub é praticando. Crie seu primeiro repositório e comece a desenvolver seus próprios projetos.</p>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn primary">Acessar GitHub ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#inicio" class="logo">⌘ GitHub Academy</a>
+    <p>Projeto educacional desenvolvido para aprender GitHub.</p><p>© 2026 — Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
